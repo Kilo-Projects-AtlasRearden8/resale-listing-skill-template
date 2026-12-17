@@ -103,7 +103,12 @@ export function createResaleListingSkill(options = {}) {
     if (!res.ok) {
       throw new Error(`resale-listing-skill: endpoint responded ${res.status}`);
     }
-    const data = await res.json();
+    let data;
+    try {
+      data = await res.json();
+    } catch (_err) {
+      throw new Error('resale-listing-skill: endpoint did not return valid JSON');
+    }
     return parseListing(extractContent(data), marketplace);
   }
 
