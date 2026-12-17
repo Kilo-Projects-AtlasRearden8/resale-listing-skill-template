@@ -1,0 +1,17 @@
+{
+  "name": "@asdale-dynamics/resale-listing-skill",
+  "version": "1.0.0",
+  "description": "Agent skill template that drafts eBay/Amazon listing titles and descriptions from item notes using a configurable OpenAI-compatible endpoint (default Ollama). Local-first, no API keys required.",
+  "type": "module",
+  "main": "src/resale-listing-skill.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dylanasdale/resale-listing-skill-template"
+  },
+  "keywords": ["ebay", "amazon", "reselling", "ollama", "llm", "agent-skill", "asdale-dynamics"],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT"
+}
